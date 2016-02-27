@@ -1,0 +1,1 @@
+Please fix typos/mistakes in a pull request please :)
